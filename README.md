@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://www.paypal.com/paypalme/kostyamat">
+    <img src="https://thumbs.dreamstime.com/b/cute-kawaii-coffee-mug-character-smiling-steam-isolated-white-adorable-cartoon-happy-face-decorative-lace-pattern-401912575.jpg" alt="Buy me a coffee" width="200"/>
+    <br>
+    <strong>If you found my work helpful, buy me a coffee! It keeps me motivated ☕</strong>
+  </a>
+</p>
+
+
+
 # ESPHome Smart Fan Controller | Розумний Контролер Вентилятора
 
 ![](docs/WEB-interface.png)  
